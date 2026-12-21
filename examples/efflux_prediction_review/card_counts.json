@@ -1,0 +1,107 @@
+{
+  "aro_index_rows": 6463,
+  "card_version": "4.0.2",
+  "all_model_types": {
+    "protein homolog model": 6059,
+    "protein knockout model": 16,
+    "protein variant model": 239,
+    "unknown": 48,
+    "protein overexpression model": 15,
+    "rRNA gene variant model": 86
+  },
+  "efflux_rows": 333,
+  "efflux_model_types": {
+    "protein homolog model": 276,
+    "protein knockout model": 4,
+    "protein variant model": 27,
+    "protein overexpression model": 15,
+    "unknown": 11
+  },
+  "efflux_mechanism_labels": [
+    [
+      "antibiotic efflux",
+      295
+    ],
+    [
+      "antibiotic efflux;antibiotic target alteration",
+      28
+    ],
+    [
+      "antibiotic efflux;antibiotic target alteration;resistance by absence",
+      4
+    ],
+    [
+      "antibiotic efflux;reduced permeability to antibiotic",
+      4
+    ],
+    [
+      "antibiotic efflux;antibiotic target alteration;reduced permeability to antibiotic",
+      2
+    ]
+  ],
+  "efflux_families_n": 27,
+  "efflux_top_families": [
+    [
+      "major facilitator superfamily (MFS) antibiotic efflux pump",
+      113
+    ],
+    [
+      "resistance-nodulation-cell division (RND) antibiotic efflux pump",
+      84
+    ],
+    [
+      "antibiotic efflux regulatory protein;resistance-nodulation-cell division (RND) antibiotic efflux pump",
+      42
+    ],
+    [
+      "ATP-binding cassette (ABC) antibiotic efflux pump",
+      29
+    ],
+    [
+      "small multidrug resistance (SMR) antibiotic efflux pump",
+      12
+    ],
+    [
+      "multidrug and toxic compound extrusion (MATE) transporter",
+      9
+    ],
+    [
+      "antibiotic efflux regulatory protein;major facilitator superfamily (MFS) antibiotic efflux pump",
+      5
+    ],
+    [
+      "antibiotic efflux regulatory protein;pmr phosphoethanolamine transferase",
+      4
+    ],
+    [
+      "antibiotic efflux regulatory protein;major facilitator superfamily (MFS) antibiotic efflux pump;resistance-nodulation-cell division (RND) antibiotic efflux pump",
+      4
+    ],
+    [
+      "ATP-binding cassette (ABC) antibiotic efflux pump;antibiotic efflux regulatory protein;pmr phosphoethanolamine transferase;transmembrane protein conferring colistin resistance",
+      4
+    ],
+    [
+      "ATP-binding cassette (ABC) antibiotic efflux pump;antibiotic efflux regulatory protein;major facilitator superfamily (MFS) antibiotic efflux pump;resistance-nodulation-cell division (RND) antibiotic efflux pump",
+      3
+    ],
+    [
+      "antibiotic efflux regulatory protein;daptomycin resistant liaF",
+      2
+    ],
+    [
+      "antibiotic efflux regulatory protein;daptomycin resistant liaR",
+      2
+    ],
+    [
+      "antibiotic efflux regulatory protein;daptomycin resistant liaS",
+      2
+    ],
+    [
+      "ATP-binding cassette (ABC) antibiotic efflux pump;General Bacterial Porin with reduced permeability to beta-lactams;antibiotic efflux regulatory protein;major facilitator superfamily (MFS) antibiotic efflux pump;resistance-nodulation-cell division (RND) antibiotic efflux pump",
+      2
+    ]
+  ],
+  "snps_rows_total": 327,
+  "efflux_entries_with_curated_snps": 41
+}
