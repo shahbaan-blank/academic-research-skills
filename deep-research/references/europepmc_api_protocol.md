@@ -85,6 +85,28 @@ A reference title can contain a double quote, which would close the quoted phras
 
 Requests are fenced to host `www.ebi.ac.uk` **and** path prefix `/europepmc/webservices/rest/`. The host alone is not enough: that host serves many unrelated EBI services, so a mangled path must not silently query one of those.
 
+## Topic search and search logging
+
+`europepmc_client.py` answers "does this reference exist?". A review's Methods section has to answer a different question: what was searched, where, when, and how many records came back. `scripts/europepmc_search_log.py` covers that second question and nothing else.
+
+It takes a JSON spec (`label`, an optional `result_type`, and a list of `{id, purpose, query}` searches, each optionally with `limit` and `sort`) and writes three files side by side:
+
+- `<label>_search_log.md` — database, run timestamp in UTC, the resultType used, the unique record count, and one row per search with the query string **verbatim**, the hit count Europe PMC returned, and how many records were retrieved.
+- `<label>_records.csv` — one row per unique record, deduplicated on DOI, else PMID, else the Europe PMC `source:id`, carrying `first_seen_in` (the search that first returned it) and `queries` (every search that found it).
+- `<label>_raw.json` — the run metadata and every record as returned, abstracts included, so a reading list can be rebuilt without re-querying.
+
+Rules this script keeps, which matter if its output is quoted in a manuscript:
+
+- A hit count is what the index returned for that string on that date. It is **not** a count of eligible studies; no screening is applied here, and the log says so in its own text. Europe PMC grows daily, so a re-run will differ.
+- A search that cannot be reached is written into the log as `unreachable`, never as `0`, the remaining searches still run, the log states that the run is incomplete and that the unique total is a floor, and the exit code is 2. A 503 on one query must not become "no literature on this topic".
+- 429, 5xx and read timeouts are retried with a growing backoff; a body that is not JSON is an error page, not a miss, and is not retried. Pacing is 1 request/second, matching the client.
+- `result_type` defaults to `core`, so abstracts come back with the records and screening needs no second fetch; `lite` is available for a large sweep. A `core` page is capped at 100 records, a `lite` page at 1000.
+- A search is paged to exhaustion unless it carries `limit`: a top-N cut silently drops the tail of a large result set, which a PRISMA identification count cannot afford. `sort` only decides which records a capped search keeps.
+- Without `limit`, a search whose hit count exceeds 5,000 is refused rather than paged, so a mistyped query cannot walk the index.
+- Example specs: `scripts/search_plans/efflux_methods_2026-12-21.json` (efflux measurement methods, 2016-2026, capped and sorted per search) and `projects/campylobacter-efflux/searches.json` (paged to exhaustion).
+
+It does not screen, rank or verify DOIs. DOI verification stays with the four-index resolvers and `europepmc_client.py`.
+
 ## Cross-references
 
 - Sibling protocols: `crossref_api_protocol.md`, `openalex_api_protocol.md`, `semantic_scholar_api_protocol.md`, `arxiv_api_protocol.md`

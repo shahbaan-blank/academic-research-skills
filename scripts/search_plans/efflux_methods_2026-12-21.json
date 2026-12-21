@@ -1,0 +1,126 @@
+{
+  "label": "efflux-methods-2026-12-21",
+  "note": "Methods-review search behind the measuring-efflux reading list. The date filter is written into each query here because this spec format ANDs nothing automatically. Run as: python3 scripts/europepmc_search_log.py scripts/search_plans/efflux_methods_2026-12-21.json --out-dir out/",
+  "result_type": "core",
+  "searches": [
+    {
+      "id": "Q0",
+      "purpose": "Broad: efflux measurement methods",
+      "query": "((TITLE:\"efflux\" OR ABSTRACT:\"efflux\") AND (bacteri* OR \"Gram-negative\" OR \"Escherichia coli\" OR Pseudomonas OR Salmonella OR Acinetobacter OR Klebsiella OR Campylobacter OR Neisseria) AND (TITLE:assay OR ABSTRACT:assay OR TITLE:assays OR ABSTRACT:assays OR TITLE:method OR ABSTRACT:method OR TITLE:methods OR ABSTRACT:methods OR TITLE:measurement OR ABSTRACT:measurement OR TITLE:quantification OR ABSTRACT:quantification)) AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 40,
+      "sort": "CITED desc"
+    },
+    {
+      "id": "Q1",
+      "purpose": "Hoechst / ethidium accumulation",
+      "query": "((TITLE:\"efflux\" OR ABSTRACT:\"efflux\") AND (bacteri* OR \"Gram-negative\" OR \"Escherichia coli\" OR Pseudomonas OR Salmonella OR Acinetobacter OR Klebsiella OR Campylobacter OR Neisseria) AND (TITLE:\"Hoechst 33342\" OR ABSTRACT:\"Hoechst 33342\" OR TITLE:ethidium OR ABSTRACT:ethidium) AND (TITLE:accumulation OR ABSTRACT:accumulation OR TITLE:assay OR ABSTRACT:assay)) AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 40,
+      "sort": "CITED desc"
+    },
+    {
+      "id": "Q2",
+      "purpose": "Nile red / real-time efflux dyes",
+      "query": "((TITLE:\"efflux\" OR ABSTRACT:\"efflux\") AND (bacteri* OR \"Gram-negative\" OR \"Escherichia coli\" OR Pseudomonas OR Salmonella OR Acinetobacter OR Klebsiella OR Campylobacter OR Neisseria) AND (TITLE:\"Nile red\" OR ABSTRACT:\"Nile red\" OR TITLE:dinaphthylamine OR ABSTRACT:dinaphthylamine OR TITLE:\"real-time efflux\" OR ABSTRACT:\"real-time efflux\" OR TITLE:BODIPY OR ABSTRACT:BODIPY)) AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 30,
+      "sort": "CITED desc"
+    },
+    {
+      "id": "Q3",
+      "purpose": "Flow cytometry / single-cell / microfluidics",
+      "query": "((TITLE:\"efflux\" OR ABSTRACT:\"efflux\") AND (bacteri* OR \"Gram-negative\" OR \"Escherichia coli\" OR Pseudomonas OR Salmonella OR Acinetobacter OR Klebsiella OR Campylobacter OR Neisseria) AND (TITLE:\"flow cytometry\" OR ABSTRACT:\"flow cytometry\" OR TITLE:\"single-cell\" OR ABSTRACT:\"single-cell\" OR TITLE:\"single cell\" OR ABSTRACT:\"single cell\" OR TITLE:microfluidic* OR ABSTRACT:microfluidic* OR TITLE:\"time-lapse\" OR ABSTRACT:\"time-lapse\")) AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 40,
+      "sort": "CITED desc"
+    },
+    {
+      "id": "Q4",
+      "purpose": "LC-MS antibiotic accumulation",
+      "query": "((bacteri* OR \"Gram-negative\" OR \"Escherichia coli\" OR Pseudomonas OR Salmonella OR Acinetobacter OR Klebsiella OR Campylobacter OR Neisseria) AND (TITLE:accumulation OR ABSTRACT:accumulation OR TITLE:uptake OR ABSTRACT:uptake OR TITLE:permeation OR ABSTRACT:permeation) AND (TITLE:\"mass spectrometry\" OR ABSTRACT:\"mass spectrometry\" OR TITLE:\"LC-MS\" OR ABSTRACT:\"LC-MS\" OR TITLE:\"LC-MS/MS\" OR ABSTRACT:\"LC-MS/MS\") AND (TITLE:antibiotic OR ABSTRACT:antibiotic OR TITLE:antibiotics OR ABSTRACT:antibiotics OR TITLE:antimicrobial OR ABSTRACT:antimicrobial)) AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 40,
+      "sort": "CITED desc"
+    },
+    {
+      "id": "Q5",
+      "purpose": "Fluorescent antibiotics / UV / Raman accumulation",
+      "query": "((bacteri* OR \"Gram-negative\" OR \"Escherichia coli\" OR Pseudomonas OR Salmonella OR Acinetobacter OR Klebsiella OR Campylobacter OR Neisseria) AND (TITLE:accumulation OR ABSTRACT:accumulation OR TITLE:uptake OR ABSTRACT:uptake) AND (TITLE:\"fluorescent antibiotic*\" OR ABSTRACT:\"fluorescent antibiotic*\" OR TITLE:\"intrinsic fluorescence\" OR ABSTRACT:\"intrinsic fluorescence\" OR TITLE:\"deep-UV\" OR ABSTRACT:\"deep-UV\" OR TITLE:Raman OR ABSTRACT:Raman OR TITLE:\"click chemistry\" OR ABSTRACT:\"click chemistry\") AND (TITLE:antibiotic OR ABSTRACT:antibiotic OR TITLE:antibiotics OR ABSTRACT:antibiotics)) AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 30,
+      "sort": "CITED desc"
+    },
+    {
+      "id": "Q6",
+      "purpose": "Kinetics: nitrocefin / kinetic modelling",
+      "query": "((TITLE:\"efflux\" OR ABSTRACT:\"efflux\") AND (bacteri* OR \"Gram-negative\" OR \"Escherichia coli\" OR Pseudomonas OR Salmonella OR Acinetobacter OR Klebsiella OR Campylobacter OR Neisseria) AND (TITLE:nitrocefin OR ABSTRACT:nitrocefin OR TITLE:\"kinetic model\" OR ABSTRACT:\"kinetic model\" OR TITLE:\"kinetic modeling\" OR ABSTRACT:\"kinetic modeling\" OR TITLE:\"kinetic parameters\" OR ABSTRACT:\"kinetic parameters\" OR TITLE:Michaelis OR ABSTRACT:Michaelis)) AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 30,
+      "sort": "CITED desc"
+    },
+    {
+      "id": "Q7",
+      "purpose": "Proteoliposome / reconstituted transport",
+      "query": "((TITLE:\"efflux\" OR ABSTRACT:\"efflux\") AND (TITLE:proteoliposome* OR ABSTRACT:proteoliposome* OR TITLE:reconstitut* OR ABSTRACT:reconstitut* OR TITLE:nanodisc* OR ABSTRACT:nanodisc*) AND (TITLE:RND OR ABSTRACT:RND OR TITLE:MATE OR ABSTRACT:MATE OR TITLE:AcrB OR ABSTRACT:AcrB OR TITLE:MexB OR ABSTRACT:MexB OR TITLE:NorM OR ABSTRACT:NorM OR TITLE:AcrAB OR ABSTRACT:AcrAB OR TITLE:MexAB OR ABSTRACT:MexAB OR TITLE:multidrug OR ABSTRACT:multidrug)) AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 30,
+      "sort": "CITED desc"
+    },
+    {
+      "id": "Q8",
+      "purpose": "Inhibitor artefacts (PAbN, CCCP)",
+      "query": "((TITLE:\"efflux\" OR ABSTRACT:\"efflux\") AND (TITLE:PAβN OR ABSTRACT:PAβN OR TITLE:PAbN OR ABSTRACT:PAbN OR TITLE:\"phenylalanine-arginine\" OR ABSTRACT:\"phenylalanine-arginine\" OR TITLE:CCCP OR ABSTRACT:CCCP OR TITLE:\"carbonyl cyanide\" OR ABSTRACT:\"carbonyl cyanide\") AND (TITLE:permeabil* OR ABSTRACT:permeabil* OR TITLE:\"outer membrane\" OR ABSTRACT:\"outer membrane\" OR TITLE:\"off-target\" OR ABSTRACT:\"off-target\" OR TITLE:artefact* OR ABSTRACT:artefact* OR TITLE:artifact* OR ABSTRACT:artifact*)) AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 30,
+      "sort": "CITED desc"
+    },
+    {
+      "id": "Q9",
+      "purpose": "Separating permeability from efflux",
+      "query": "((TITLE:\"efflux\" OR ABSTRACT:\"efflux\") AND (TITLE:hyperporinated OR ABSTRACT:hyperporinated OR TITLE:hyperpermeable OR ABSTRACT:hyperpermeable OR TITLE:\"permeability barrier\" OR ABSTRACT:\"permeability barrier\" OR TITLE:\"outer membrane permeability\" OR ABSTRACT:\"outer membrane permeability\") AND (TITLE:accumulation OR ABSTRACT:accumulation OR TITLE:uptake OR ABSTRACT:uptake OR TITLE:penetration OR ABSTRACT:penetration)) AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 30,
+      "sort": "CITED desc"
+    },
+    {
+      "id": "Q10",
+      "purpose": "Expression-level proxies (RT-qPCR, reporters, proteomics)",
+      "query": "((TITLE:\"efflux\" OR ABSTRACT:\"efflux\") AND (bacteri* OR \"Gram-negative\" OR \"Escherichia coli\" OR Pseudomonas OR Salmonella OR Acinetobacter OR Klebsiella OR Campylobacter OR Neisseria) AND (TITLE:RT-qPCR OR ABSTRACT:RT-qPCR OR TITLE:qRT-PCR OR ABSTRACT:qRT-PCR OR TITLE:\"reporter\" OR ABSTRACT:\"reporter\" OR TITLE:proteomic* OR ABSTRACT:proteomic*) AND (TITLE:acrB OR ABSTRACT:acrB OR TITLE:mexB OR ABSTRACT:mexB OR TITLE:adeB OR ABSTRACT:adeB OR TITLE:cmeB OR ABSTRACT:cmeB OR TITLE:mtrD OR ABSTRACT:mtrD OR TITLE:\"efflux pump expression\" OR ABSTRACT:\"efflux pump expression\" OR TITLE:overexpression OR ABSTRACT:overexpression)) AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 30,
+      "sort": "CITED desc"
+    },
+    {
+      "id": "Q11",
+      "purpose": "EtBr agar cartwheel / screening",
+      "query": "((TITLE:\"efflux\" OR ABSTRACT:\"efflux\") AND (TITLE:cartwheel OR ABSTRACT:cartwheel OR TITLE:\"ethidium bromide agar\" OR ABSTRACT:\"ethidium bromide agar\" OR TITLE:\"EtBr-agar\" OR ABSTRACT:\"EtBr-agar\")) AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 20,
+      "sort": "CITED desc"
+    },
+    {
+      "id": "Q12",
+      "purpose": "Reviews, efflux + method word in title, bacterial (most cited)",
+      "query": "(TITLE:efflux AND (TITLE:assay OR TITLE:assays OR TITLE:method OR TITLE:methods OR TITLE:measuring OR TITLE:measurement OR TITLE:quantif* OR TITLE:detect* OR TITLE:accumulation OR TITLE:tools OR TITLE:approaches OR TITLE:techniques) AND (bacteri* OR \"Gram-negative\" OR \"Escherichia coli\" OR Pseudomonas OR Salmonella OR Acinetobacter OR Klebsiella OR Campylobacter OR Neisseria) AND PUB_TYPE:\"review\") AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 40,
+      "sort": "CITED desc"
+    },
+    {
+      "id": "Q13",
+      "purpose": "Reviews, efflux + method word in title, bacterial (most recent)",
+      "query": "(TITLE:efflux AND (TITLE:assay OR TITLE:assays OR TITLE:method OR TITLE:methods OR TITLE:measuring OR TITLE:measurement OR TITLE:quantif* OR TITLE:detect* OR TITLE:accumulation OR TITLE:tools OR TITLE:approaches OR TITLE:techniques) AND (bacteri* OR \"Gram-negative\" OR \"Escherichia coli\" OR Pseudomonas OR Salmonella OR Acinetobacter OR Klebsiella OR Campylobacter OR Neisseria) AND PUB_TYPE:\"review\") AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 60,
+      "sort": "P_PDATE_D desc"
+    },
+    {
+      "id": "Q14",
+      "purpose": "Reviews on accumulation / permeation in Gram-negatives",
+      "query": "((TITLE:\"antibiotic accumulation\" OR ABSTRACT:\"antibiotic accumulation\" OR TITLE:\"drug accumulation\" OR ABSTRACT:\"drug accumulation\" OR TITLE:permeation OR ABSTRACT:permeation OR TITLE:\"intracellular concentration\" OR ABSTRACT:\"intracellular concentration\" OR TITLE:penetration OR ABSTRACT:penetration) AND (TITLE:\"Gram-negative\" OR ABSTRACT:\"Gram-negative\") AND PUB_TYPE:\"review\") AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 40,
+      "sort": "CITED desc"
+    },
+    {
+      "id": "Q15",
+      "purpose": "Any paper, efflux + method word in title (gap check)",
+      "query": "(TITLE:efflux AND (TITLE:assay OR TITLE:assays OR TITLE:method OR TITLE:methods OR TITLE:measuring OR TITLE:measurement OR TITLE:quantif* OR TITLE:detect* OR TITLE:accumulation OR TITLE:tools OR TITLE:approaches OR TITLE:techniques) AND (bacteri* OR \"Gram-negative\" OR \"Escherichia coli\" OR Pseudomonas OR Salmonella OR Acinetobacter OR Klebsiella OR Campylobacter OR Neisseria)) AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 60,
+      "sort": "CITED desc"
+    },
+    {
+      "id": "Q16",
+      "purpose": "Any paper, efflux + method word in title, newest",
+      "query": "(TITLE:efflux AND (TITLE:assay OR TITLE:assays OR TITLE:method OR TITLE:methods OR TITLE:measuring OR TITLE:measurement OR TITLE:quantif* OR TITLE:detect* OR TITLE:accumulation OR TITLE:tools OR TITLE:approaches OR TITLE:techniques) AND (bacteri* OR \"Gram-negative\" OR \"Escherichia coli\" OR Pseudomonas OR Salmonella OR Acinetobacter OR Klebsiella OR Campylobacter OR Neisseria)) AND PUB_YEAR:[2016 TO 2026]",
+      "limit": 80,
+      "sort": "P_PDATE_D desc"
+    }
+  ]
+}
