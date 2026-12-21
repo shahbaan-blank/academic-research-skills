@@ -1,0 +1,278 @@
+{
+ "verified_on": "2026-12-21",
+ "reading_list": [
+  {
+   "doi": "10.1093/bib/bbae206",
+   "section": "2. How well does genome-based prediction actually work?",
+   "claim_type": "bioinformatic",
+   "why": "The benchmark the whole argument rests on: an independent assessment of computational AMR phenotype prediction, so the review's performance claims come from a benchmark rather than from each tool's own paper.",
+   "check": "Which species and drugs fall furthest below the headline accuracy, and whether the drugs that fail are the ones where efflux is the dominant mechanism (fluoroquinolones, tigecycline, macrolides, beta-lactams in P. aeruginosa). Note the exact metric used (VME/ME or balanced accuracy) and the test-set design."
+  },
+  {
+   "doi": "10.1016/j.cmi.2026.05.012",
+   "section": "2. How well does genome-based prediction actually work?",
+   "claim_type": "bioinformatic",
+   "why": "EUCAST subcommittee's 2025/2026 update on WGS-based susceptibility prediction, organism by organism. The most citable authority for 'what genome-based prediction is and is not ready for', and it supersedes the 2017 report.",
+   "check": "The exact wording on which organisms are not ready and why; any sentence that names efflux, permeability or expression as the reason. This is the quote that frames the review's problem statement."
+  },
+  {
+   "doi": "10.1128/cmr.00179-21",
+   "section": "3. Why efflux breaks the gene-presence model",
+   "claim_type": "bioinformatic",
+   "why": "Kim et al.'s CMR review states plainly that ML models treat genes as independent predictors with no account of structural or functional linkage, and may fail on new mutational variants of known genes. That is the review's thesis in general form; the new review supplies the efflux-specific case.",
+   "check": "The precise passage on independence assumptions and on novel variants, and whether efflux is used as an example or only implied. Also their taxonomy of prediction targets (binary SIR vs MIC) for use in the review's framing."
+  },
+  {
+   "doi": "10.1073/pnas.2415823121",
+   "section": "4. Allele-level efflux variation: the evidence",
+   "claim_type": "mechanistic",
+   "why": "Dai et al.'s RE-CmeABC paper: a named set of point mutations in a Campylobacter RND pump that raises efflux capacity, with mechanism and evolutionary history. The strongest single demonstration that efflux resistance can be allelic rather than a matter of overexpression.",
+   "check": "Which mutations, measured against which isogenic background, what fold-change in MIC and in accumulation, and whether complementation was done. Record the exact residue numbering; the review will need it."
+  },
+  {
+   "doi": "10.1128/mbio.01419-18",
+   "section": "4. Allele-level efflux variation: the evidence",
+   "claim_type": "mechanistic",
+   "why": "Wadsworth et al. on the mosaic mtr locus acquired from commensal Neisseria, with epistasis. Second pillar of the allele-level case and the clearest example of a pump variant that a presence/absence caller would score as plain mtrCDE.",
+   "check": "The size of the azithromycin MIC shift attributable to the mosaic allele alone, how the epistatic interaction was demonstrated, and whether transformants were used."
+  },
+  {
+   "doi": "10.1093/infdis/jiab091",
+   "section": "4. Allele-level efflux variation: the evidence",
+   "claim_type": "epidemiological",
+   "why": "Independent confirmation that the mosaic mtr locus is a major genetic determinant of azithromycin resistance in gonococcal populations, which moves the mosaic-mtr claim from one lab's result to a population-level finding.",
+   "check": "Isolate numbers, country/years, and the proportion of azithromycin resistance left unexplained once mosaic mtr is accounted for. That residual is a number the review can use."
+  },
+  {
+   "doi": "10.1016/j.cmi.2025.12.026",
+   "section": "4. Allele-level efflux variation: the evidence",
+   "claim_type": "epidemiological",
+   "why": "Recent (2026) evidence that mosaic-mtr lineages are spreading, which makes the allele-level problem current rather than historical.",
+   "check": "Whether the transmission claim rests on dated phylogenetics or on prevalence alone, and whether susceptibility data accompany the genomes."
+  },
+  {
+   "doi": "10.1093/nar/gkac920",
+   "section": "5. What the databases actually encode",
+   "claim_type": "bioinformatic",
+   "why": "CARD 2023: the reference for how CARD models resistance (protein homolog vs protein variant vs overexpression models) and for its ML support. The review's database audit is built on this structure, so the primary description must be cited exactly.",
+   "check": "The published definitions of each model type and of the overexpression model in particular, plus any statement about how efflux determinants are curated. Confirm the version numbers quoted in the audit."
+  },
+  {
+   "doi": "10.1038/s41598-021-91456-0",
+   "section": "5. What the databases actually encode",
+   "claim_type": "bioinformatic",
+   "why": "AMRFinderPlus and the Reference Gene Catalog: the second database audited, and the source for what the allele vs gene-family hierarchy means.",
+   "check": "How the catalogue distinguishes allele nodes from gene-family nodes and what the POINT subtype covers. The audit's counts are only interpretable against these definitions."
+  },
+  {
+   "doi": "10.1093/jac/dkaa345",
+   "section": "5. What the databases actually encode",
+   "claim_type": "bioinformatic",
+   "why": "ResFinder 4.0 is the third widely used tool and the one that explicitly predicts phenotype from genotype, including point mutations through PointFinder.",
+   "check": "Which efflux determinants, if any, are in ResFinder's phenotype tables, and how point mutations are handled relative to acquired genes."
+  },
+  {
+   "doi": "10.3389/fcimb.2026.1924354",
+   "section": "1. Framing and what this review adds",
+   "claim_type": "bioinformatic",
+   "why": "Closest competitor. A 2026 mini-review arguing that genotype-to-phenotype prediction fails because multidimensional resistance is reduced to binary presence/absence, with efflux as one example among several. The new review must cite it and state what it adds beyond it.",
+   "check": "Exactly how much space efflux gets, whether any quantitative evidence is given, and whether database annotation is examined. Those are the differences the new review will claim."
+  },
+  {
+   "doi": "10.3390/ijms272310728",
+   "section": "1. Framing and what this review adds",
+   "claim_type": "bioinformatic",
+   "why": "Direct overlap for tuberculosis: a 2026 review of efflux pumps and regulatory variants in M. tuberculosis genomics, arguing for incorporating validated efflux variants into prediction. This is the strongest reason to scope the new review to Gram-negatives.",
+   "check": "Whether its argument generalises beyond M. tuberculosis and whether it audits any database. If it does both, the new review's contribution narrows and the framing must change."
+  },
+  {
+   "doi": "10.3390/pathogens15040381",
+   "section": "1. Framing and what this review adds",
+   "claim_type": "bioinformatic",
+   "why": "A 2026 review of phenotype-genotype discordance in A. baumannii that covers efflux among other mechanisms. Overlapping territory for one organism; needed for the competitor map.",
+   "check": "Whether efflux discordance is quantified or only described, and whether ade- pump alleles are discussed at all."
+  },
+  {
+   "doi": "10.1097/qco.0000000000001158",
+   "section": "1. Framing and what this review adds",
+   "claim_type": "bioinformatic",
+   "why": "2025 Current Opinion review asking whether genotypes underlying resistant phenotypes in Gram-negatives can be identified. Closest in organism scope; sets out the discordance problem the new review localises to efflux.",
+   "check": "Whether regulatory mutations and efflux are named as causes of residual discordance, and which drugs they attach to."
+  },
+  {
+   "doi": "10.1038/s41467-018-06634-y",
+   "section": "6. What ML models learn about efflux",
+   "claim_type": "bioinformatic",
+   "why": "Kavvas et al. applied ML to the M. tuberculosis pan-genome and recovered efflux-associated genes among the features. A concrete case of efflux surfacing in an ML model's feature set rather than in its curated input.",
+   "check": "Which efflux genes were recovered, whether any was functionally validated in the same paper, and how feature importance was computed (this sets the evidence tier: B1 vs B2)."
+  },
+  {
+   "doi": "10.1038/s41467-020-16310-9",
+   "section": "6. What ML models learn about efflux",
+   "claim_type": "bioinformatic",
+   "why": "A biochemically interpretable ML classifier for microbial GWAS: the methodological answer to 'ML found a gene, so what?'. Useful for the review's recommendations section.",
+   "check": "How interpretability is operationalised and whether a transport or efflux phenotype is among the worked examples."
+  },
+  {
+   "doi": "10.1128/msystems.00123-17",
+   "section": "6. What ML models learn about efflux",
+   "claim_type": "bioinformatic",
+   "why": "ML over genomes from metagenomes identifying influential antibiotic-resistance genes: a feature-importance study to check whether efflux genes rank high, and an example of the metagenomic route into the same problem.",
+   "check": "Whether efflux genes appear in the influential set, and whether phenotype labels were measured or inferred."
+  },
+  {
+   "doi": "10.1128/msystems.00346-21",
+   "section": "6. What ML models learn about efflux",
+   "claim_type": "bioinformatic",
+   "why": "Moradigaravand group's prediction of resistance to sub-inhibitory concentrations in E. coli: sub-MIC phenotypes are where efflux contributions are largest, so this tests whether the signal is learnable at all.",
+   "check": "The feature set (gene presence, SNPs, k-mers?), the cross-validation scheme (is it population-structure aware?), and whether efflux loci appear among the top features."
+  },
+  {
+   "doi": "10.1038/s41598-017-18972-w",
+   "section": "2. How well does genome-based prediction actually work?",
+   "claim_type": "bioinformatic",
+   "why": "Nguyen et al.'s in silico MIC panel for K. pneumoniae: an early, much-cited demonstration of MIC-level prediction, and a baseline for how much of the error budget is left unexplained.",
+   "check": "Accuracy within one doubling dilution per drug, and whether the authors attribute residual error to any mechanism."
+  },
+  {
+   "doi": "10.1038/srep27930",
+   "section": "2. How well does genome-based prediction actually work?",
+   "claim_type": "bioinformatic",
+   "why": "AMR prediction in PATRIC and RAST: the reference for the k-mer/AdaBoost family of predictors that later work builds on, and for how training sets are assembled.",
+   "check": "How the training phenotypes were obtained and whether any mechanism-level interpretation is offered."
+  },
+  {
+   "doi": "10.1093/bib/bbab313",
+   "section": "2. How well does genome-based prediction actually work?",
+   "claim_type": "bioinformatic",
+   "why": "The genomic data resource of laboratory-derived susceptibility phenotypes that many ML papers train on. Worth reading for what metadata the field's standard training data does and does not carry (expression, media, MIC method).",
+   "check": "Whether MIC method and medium are recorded per isolate. If not, that is a concrete reason efflux-driven phenotypes are noisy in training data."
+  },
+  {
+   "doi": "10.1128/msphere.00647-26",
+   "section": "7. What would fix it",
+   "claim_type": "bioinformatic",
+   "why": "2026 review on generalisability and reproducibility in ML-based AMR prediction. The methodological frame for the new review's recommendations, and a check that those recommendations are not already published.",
+   "check": "Their list of recommended practices, so the new review's recommendations can be stated as additions rather than repetitions."
+  },
+  {
+   "doi": "10.1016/j.cmi.2022.04.017",
+   "section": "2. How well does genome-based prediction actually work?",
+   "claim_type": "bioinformatic",
+   "why": "'Inferring antibiotic susceptibility from metagenomic data: dream or reality?' \u2014 the clearest statement of why gene detection is not phenotype, from the clinical-microbiology side.",
+   "check": "Which arguments are about efflux or expression specifically; these are quotable for the problem statement."
+  },
+  {
+   "doi": "10.1093/bioinformatics/bty539",
+   "section": "6. What ML models learn about efflux",
+   "claim_type": "bioinformatic",
+   "why": "pyseer is the standard bacterial GWAS tool; the review needs it to discuss why unitig- and k-mer-based association can in principle find efflux alleles that gene-presence callers miss.",
+   "check": "How population structure is controlled and what the minimum allele frequency defaults are. Rare efflux alleles may be filtered out before testing, which is itself a point for the review."
+  },
+  {
+   "doi": "10.1038/s41588-017-0029-0",
+   "section": "6. What ML models learn about efflux",
+   "claim_type": "bioinformatic",
+   "why": "The large M. tuberculosis GWAS that set the standard for genome-wide resistance association, including loci outside canonical targets.",
+   "check": "Whether efflux or transporter loci reached significance, and the effect sizes if so."
+  },
+  {
+   "doi": "10.3389/fgene.2019.00922",
+   "section": "6. What ML models learn about efflux",
+   "claim_type": "bioinformatic",
+   "why": "An ML TB prediction paper that names efflux; useful as a worked example of how efflux variants get included or excluded from feature sets.",
+   "check": "Whether efflux features were curated in by hand or learned, and how performance changed with them."
+  },
+  {
+   "doi": "10.1038/s41467-020-17980-1",
+   "section": "4. Allele-level efflux variation: the evidence",
+   "claim_type": "epidemiological",
+   "why": "Gonococcal adaptation to the cervical environment associated with increased antibiotic susceptibility: shows the mtr system's alleles moving susceptibility in both directions under natural selection, which complicates any one-way gene-to-resistance mapping.",
+   "check": "Which mtr alleles were involved and how susceptibility was measured. Useful counter-example for the review's balance."
+  },
+  {
+   "doi": "10.1099/mgen.0.001006",
+   "section": "4. Allele-level efflux variation: the evidence",
+   "claim_type": "epidemiological",
+   "why": "Surveillance genomics of 1,710 US gonococcal isolates: a dataset where genotype-based prediction and measured MICs sit side by side at scale, for the efflux-attributable residual.",
+   "check": "Whether the paper reports prediction performance per drug and whether mtr alleles were treated as alleles or as gene presence."
+  },
+  {
+   "doi": "10.1093/jac/dkag047",
+   "section": "4. Allele-level efflux variation: the evidence",
+   "claim_type": "mechanistic",
+   "why": "2026 follow-up characterising the florfenicol channel of the RE-CmeABC variant: shows the allele changes substrate handling, not just capacity. Strengthens the mechanistic claim beyond MIC shifts.",
+   "check": "Which structural or kinetic evidence is given, and whether an isogenic comparison underpins it (sets the evidence tier)."
+  },
+  {
+   "doi": "10.1128/mmbr.00198-23",
+   "section": "3. Why efflux breaks the gene-presence model",
+   "claim_type": "mechanistic",
+   "why": "Klenotic and Yu's structural review of RND transporters: the structural background for why single residue changes in the distal binding pocket alter substrate range. Cited for mechanism, not for the gap.",
+   "check": "Which residues and pockets are implicated in substrate selection, so the review can connect structure to the allele-level claim."
+  },
+  {
+   "doi": "10.1099/mic.0.001438",
+   "section": "3. Why efflux breaks the gene-presence model",
+   "claim_type": "mechanistic",
+   "why": "Wilhelm and Pos on determinants of substrate specificity in RND pumps: the second structural anchor, and a 2024 review that frames efflux as structural rather than as a genomic prediction problem (part of the gap argument).",
+   "check": "Whether any natural clinical allele is discussed, as opposed to engineered mutants."
+  },
+  {
+   "doi": "10.1128/mbio.01403-23",
+   "section": "3. Why efflux breaks the gene-presence model",
+   "claim_type": "mechanistic",
+   "why": "Molecular determinants of avoidance and inhibition of P. aeruginosa MexB: direct evidence that small changes in the pump change which drugs it handles.",
+   "check": "Whether the determinants are natural variants or engineered, and what was measured (transport, MIC, accumulation)."
+  },
+  {
+   "doi": "10.1128/mbio.00840-16",
+   "section": "7. What would fix it",
+   "claim_type": "mechanistic",
+   "why": "Blair and Piddock's methods review on measuring export. The standard the review should hold functional claims to, and the source for why expression-level and transport-level measurements are not interchangeable.",
+   "check": "Their stated minimum evidence for attributing a phenotype to a pump. That is the evidence bar for the review's own tier system."
+  },
+  {
+   "doi": "10.1093/jac/dku380",
+   "section": "3. Why efflux breaks the gene-presence model",
+   "claim_type": "mechanistic",
+   "why": "Expression of homologous RND genes depends on AcrB expression: a concrete demonstration that pump genes are not independent of each other, which is exactly the assumption the models make.",
+   "check": "The isogenic design and whether the dependency was shown at transcript or protein level."
+  },
+  {
+   "doi": "10.3389/fmicb.2015.00100",
+   "section": "3. Why efflux breaks the gene-presence model",
+   "claim_type": "mechanistic",
+   "why": "Zgurskaya on coupling of transport reactions across the two membranes: the background for why a single-component transporter's contribution depends on an RND partner, so gene presence alone is uninformative. Overlaps Tham's unpublished MATE/RND synergy work, so cite but do not develop the synergy argument.",
+   "check": "Keep the reading to the cross-membrane coupling argument; do not extend it into new synergy claims."
+  },
+  {
+   "doi": "10.1099/mic.0.001333",
+   "section": "3. Why efflux breaks the gene-presence model",
+   "claim_type": "mechanistic",
+   "why": "A heavily cited 2023 overview of efflux in resistance and virulence. Background citation for the opening paragraphs, and evidence that the recent efflux reviews are mechanism- or inhibitor-facing rather than prediction-facing.",
+   "check": "Whether genome-based prediction is mentioned at all. If it is not, that supports the gap claim directly."
+  },
+  {
+   "doi": "10.3390/antibiotics14080778",
+   "section": "1. Framing and what this review adds",
+   "claim_type": "mechanistic",
+   "why": "A 2025 Enterobacteriaceae efflux review. Needed for the competitor map: it shows the current efflux reviews frame the problem as overexpression and inhibition.",
+   "check": "Whether allelic variation or genomic prediction appears anywhere in it."
+  },
+  {
+   "doi": "10.1128/microbiolspec.arba-0013-2017",
+   "section": "4. Allele-level efflux variation: the evidence",
+   "claim_type": "mechanistic",
+   "why": "The standing Campylobacter AMR reference, for the CmeABC background that the RE-CmeABC work builds on.",
+   "check": "The pre-2018 account of cmeABC variation, so the review can show what changed."
+  },
+  {
+   "doi": "10.3390/antibiotics15111084",
+   "section": "7. What would fix it",
+   "claim_type": "bioinformatic",
+   "why": "2026 proposal of a round-trip framework linking genotype, phenotype and outcome in Gram-negatives. A recent framework the review's recommendations should be positioned against.",
+   "check": "Whether discordance review is operationalised, and where efflux would enter their loop."
+  }
+ ]
+}
