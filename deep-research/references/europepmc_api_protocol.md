@@ -85,6 +85,24 @@ A reference title can contain a double quote, which would close the quoted phras
 
 Requests are fenced to host `www.ebi.ac.uk` **and** path prefix `/europepmc/webservices/rest/`. The host alone is not enough: that host serves many unrelated EBI services, so a mangled path must not silently query one of those.
 
+## Topic search and search logging
+
+`europepmc_client.py` answers "does this reference exist?". A review's Methods section has to answer a different question: what was searched, where, when, and how many records came back. `scripts/europepmc_search_log.py` covers that second question and nothing else.
+
+It takes a JSON search plan (`name`, an optional `date_filter` ANDed to every query, and a list of `{id, label, query, keep, sort}` entries) and writes two files side by side:
+
+- `<name>_log.md` — run timestamp in UTC, endpoint, and one row per query with the query string **verbatim**, the hit count Europe PMC returned, how many records were kept and the sort used.
+- `<name>_records.json` — every kept record (source, id, PMID, DOI, title, authors, year, journal, citation count, publication types), so a reading list can be rebuilt from the same data without re-querying.
+
+Rules this script keeps, which matter if its output is quoted in a manuscript:
+
+- A hit count is what the index returned for that string on that date. It is **not** a count of eligible studies; no screening is applied here. Europe PMC grows daily, so a re-run will differ, and the log says so in its own text.
+- An unreachable service is logged as `unreachable (<reason>)` in the Hits column, never as `0`. A 503 on one query does not become "no literature on this topic".
+- Pacing is 1 request/second with a 2 s backoff and 3 retries on 429, matching the client.
+- Example plan: `scripts/search_plans/efflux_methods_2026-12-21.json` (efflux measurement methods, 2016-2026).
+
+It does not screen, rank, deduplicate or verify DOIs. DOI verification stays with the four-index resolvers and `europepmc_client.py`.
+
 ## Cross-references
 
 - Sibling protocols: `crossref_api_protocol.md`, `openalex_api_protocol.md`, `semantic_scholar_api_protocol.md`, `arxiv_api_protocol.md`
