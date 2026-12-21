@@ -14,14 +14,23 @@ both ask for at submission.
 | `card_counts.json` | CARD 4.0.2 efflux entries by detection-model type |
 | `amrfinder_counts.json` | AMRFinderPlus 2026-10-29.1 efflux entries, allele vs gene-family |
 
-Re-run (the search-log runner itself lands in PR #3, which is the shared copy of
-that script; this PR no longer carries its own):
+Re-run:
 
 ```bash
-python3 scripts/europepmc_search_log.py examples/efflux_prediction_review/search_plan.json --out OUT
+python3 scripts/europepmc_search_log.py examples/efflux_prediction_review/search_plan.json --out-dir OUT
 python3 scripts/amr_analysis/analyse_card.py <card-data-dir>
 python3 scripts/amr_analysis/analyse_amrfinder.py <ReferenceGeneCatalog.txt>
 ```
 
 Database releases move, so the counts will change; the scripts record which release
 they read.
+
+One caveat about reproducing the search exactly. The log here was produced by this
+thread's own runner, which has since been dropped in favour of the shared
+`scripts/europepmc_search_log.py` that landed in #5. `search_plan.json` has been
+converted to that script's input format, but the two differ in behaviour: the
+shared runner raises and writes no log when a query fails, whereas the log here
+records a failed query as `unreachable` alongside the ones that succeeded. Two of
+these twelve queries returned HTTP 503 on the first attempt, so a re-run may stop
+rather than produce a partial log. Neither records a failure as zero hits, which is
+the part that matters.

@@ -1,77 +1,65 @@
 {
- "title": "Efflux in genomic and ML-based AMR prediction",
+ "label": "efflux-prediction-2026-12-21",
  "searches": [
   {
    "id": "S1",
    "purpose": "Efflux + resistance + machine learning",
-   "query": "(TITLE_ABS:efflux OR TITLE_ABS:acrB OR TITLE_ABS:acrAB OR TITLE_ABS:mexAB OR TITLE_ABS:adeABC OR TITLE_ABS:adeB OR TITLE_ABS:mtrCDE OR TITLE_ABS:cmeABC OR TITLE_ABS:\"RND transporter\" OR TITLE_ABS:\"multidrug transporter\") AND (TITLE_ABS:\"antimicrobial resistance\" OR TITLE_ABS:\"antibiotic resistance\" OR TITLE_ABS:\"drug resistance\" OR TITLE_ABS:\"antimicrobial susceptibility\" OR TITLE_ABS:\"antibiotic susceptibility\" OR TITLE_ABS:MIC OR TITLE_ABS:\"minimum inhibitory concentration\") AND (TITLE_ABS:\"machine learning\" OR TITLE_ABS:\"deep learning\" OR TITLE_ABS:\"random forest\" OR TITLE_ABS:\"gradient boosting\" OR TITLE_ABS:XGBoost OR TITLE_ABS:\"neural network\" OR TITLE_ABS:\"support vector machine\") AND PUB_YEAR:[2000 TO 2026]",
-   "max_records": 500
+   "query": "(TITLE_ABS:efflux OR TITLE_ABS:acrB OR TITLE_ABS:acrAB OR TITLE_ABS:mexAB OR TITLE_ABS:adeABC OR TITLE_ABS:adeB OR TITLE_ABS:mtrCDE OR TITLE_ABS:cmeABC OR TITLE_ABS:\"RND transporter\" OR TITLE_ABS:\"multidrug transporter\") AND (TITLE_ABS:\"antimicrobial resistance\" OR TITLE_ABS:\"antibiotic resistance\" OR TITLE_ABS:\"drug resistance\" OR TITLE_ABS:\"antimicrobial susceptibility\" OR TITLE_ABS:\"antibiotic susceptibility\" OR TITLE_ABS:MIC OR TITLE_ABS:\"minimum inhibitory concentration\") AND (TITLE_ABS:\"machine learning\" OR TITLE_ABS:\"deep learning\" OR TITLE_ABS:\"random forest\" OR TITLE_ABS:\"gradient boosting\" OR TITLE_ABS:XGBoost OR TITLE_ABS:\"neural network\" OR TITLE_ABS:\"support vector machine\") AND PUB_YEAR:[2000 TO 2026]"
   },
   {
    "id": "S2",
    "purpose": "Efflux + resistance + WGS-based prediction/concordance",
-   "query": "(TITLE_ABS:efflux OR TITLE_ABS:acrB OR TITLE_ABS:acrAB OR TITLE_ABS:mexAB OR TITLE_ABS:adeABC OR TITLE_ABS:adeB OR TITLE_ABS:mtrCDE OR TITLE_ABS:cmeABC OR TITLE_ABS:\"RND transporter\" OR TITLE_ABS:\"multidrug transporter\") AND (TITLE_ABS:\"antimicrobial resistance\" OR TITLE_ABS:\"antibiotic resistance\" OR TITLE_ABS:\"drug resistance\" OR TITLE_ABS:\"antimicrobial susceptibility\" OR TITLE_ABS:\"antibiotic susceptibility\" OR TITLE_ABS:MIC OR TITLE_ABS:\"minimum inhibitory concentration\") AND (TITLE_ABS:\"whole genome sequencing\" OR TITLE_ABS:\"whole-genome sequencing\" OR TITLE_ABS:WGS OR TITLE_ABS:\"genotype-phenotype\" OR TITLE_ABS:\"genotype to phenotype\" OR TITLE_ABS:\"genotypic prediction\" OR TITLE_ABS:\"genomic prediction\") AND (TITLE_ABS:predict* OR TITLE_ABS:concordance OR TITLE_ABS:discordan*) AND PUB_YEAR:[2000 TO 2026]",
-   "max_records": 500
+   "query": "(TITLE_ABS:efflux OR TITLE_ABS:acrB OR TITLE_ABS:acrAB OR TITLE_ABS:mexAB OR TITLE_ABS:adeABC OR TITLE_ABS:adeB OR TITLE_ABS:mtrCDE OR TITLE_ABS:cmeABC OR TITLE_ABS:\"RND transporter\" OR TITLE_ABS:\"multidrug transporter\") AND (TITLE_ABS:\"antimicrobial resistance\" OR TITLE_ABS:\"antibiotic resistance\" OR TITLE_ABS:\"drug resistance\" OR TITLE_ABS:\"antimicrobial susceptibility\" OR TITLE_ABS:\"antibiotic susceptibility\" OR TITLE_ABS:MIC OR TITLE_ABS:\"minimum inhibitory concentration\") AND (TITLE_ABS:\"whole genome sequencing\" OR TITLE_ABS:\"whole-genome sequencing\" OR TITLE_ABS:WGS OR TITLE_ABS:\"genotype-phenotype\" OR TITLE_ABS:\"genotype to phenotype\" OR TITLE_ABS:\"genotypic prediction\" OR TITLE_ABS:\"genomic prediction\") AND (TITLE_ABS:predict* OR TITLE_ABS:concordance OR TITLE_ABS:discordan*) AND PUB_YEAR:[2000 TO 2026]"
   },
   {
    "id": "S3",
    "purpose": "Efflux + resistance + GWAS / k-mer association",
-   "query": "(TITLE_ABS:efflux OR TITLE_ABS:acrB OR TITLE_ABS:acrAB OR TITLE_ABS:mexAB OR TITLE_ABS:adeABC OR TITLE_ABS:adeB OR TITLE_ABS:mtrCDE OR TITLE_ABS:cmeABC OR TITLE_ABS:\"RND transporter\" OR TITLE_ABS:\"multidrug transporter\") AND (TITLE_ABS:\"antimicrobial resistance\" OR TITLE_ABS:\"antibiotic resistance\" OR TITLE_ABS:\"drug resistance\" OR TITLE_ABS:\"antimicrobial susceptibility\" OR TITLE_ABS:\"antibiotic susceptibility\" OR TITLE_ABS:MIC OR TITLE_ABS:\"minimum inhibitory concentration\") AND (TITLE_ABS:GWAS OR TITLE_ABS:\"genome-wide association\" OR TITLE_ABS:pyseer OR TITLE_ABS:\"k-mer\") AND PUB_YEAR:[2000 TO 2026]",
-   "max_records": 500
+   "query": "(TITLE_ABS:efflux OR TITLE_ABS:acrB OR TITLE_ABS:acrAB OR TITLE_ABS:mexAB OR TITLE_ABS:adeABC OR TITLE_ABS:adeB OR TITLE_ABS:mtrCDE OR TITLE_ABS:cmeABC OR TITLE_ABS:\"RND transporter\" OR TITLE_ABS:\"multidrug transporter\") AND (TITLE_ABS:\"antimicrobial resistance\" OR TITLE_ABS:\"antibiotic resistance\" OR TITLE_ABS:\"drug resistance\" OR TITLE_ABS:\"antimicrobial susceptibility\" OR TITLE_ABS:\"antibiotic susceptibility\" OR TITLE_ABS:MIC OR TITLE_ABS:\"minimum inhibitory concentration\") AND (TITLE_ABS:GWAS OR TITLE_ABS:\"genome-wide association\" OR TITLE_ABS:pyseer OR TITLE_ABS:\"k-mer\") AND PUB_YEAR:[2000 TO 2026]"
   },
   {
    "id": "S4",
    "purpose": "Efflux + named AMR databases/tools (bare 'CARD' dropped: matches unrelated words)",
-   "query": "(TITLE_ABS:efflux OR TITLE_ABS:acrB OR TITLE_ABS:acrAB OR TITLE_ABS:mexAB OR TITLE_ABS:adeABC OR TITLE_ABS:adeB OR TITLE_ABS:mtrCDE OR TITLE_ABS:cmeABC OR TITLE_ABS:\"RND transporter\" OR TITLE_ABS:\"multidrug transporter\") AND (TITLE_ABS:\"Comprehensive Antibiotic Resistance Database\" OR TITLE_ABS:\"CARD database\" OR TITLE_ABS:AMRFinderPlus OR TITLE_ABS:AMRFinder OR TITLE_ABS:ResFinder OR TITLE_ABS:PointFinder OR TITLE_ABS:\"Resistance Gene Identifier\")",
-   "max_records": 500
+   "query": "(TITLE_ABS:efflux OR TITLE_ABS:acrB OR TITLE_ABS:acrAB OR TITLE_ABS:mexAB OR TITLE_ABS:adeABC OR TITLE_ABS:adeB OR TITLE_ABS:mtrCDE OR TITLE_ABS:cmeABC OR TITLE_ABS:\"RND transporter\" OR TITLE_ABS:\"multidrug transporter\") AND (TITLE_ABS:\"Comprehensive Antibiotic Resistance Database\" OR TITLE_ABS:\"CARD database\" OR TITLE_ABS:AMRFinderPlus OR TITLE_ABS:AMRFinder OR TITLE_ABS:ResFinder OR TITLE_ABS:PointFinder OR TITLE_ABS:\"Resistance Gene Identifier\")"
   },
   {
    "id": "S5",
    "purpose": "Efflux + genotype-phenotype discordance",
-   "query": "(TITLE_ABS:efflux OR TITLE_ABS:acrB OR TITLE_ABS:acrAB OR TITLE_ABS:mexAB OR TITLE_ABS:adeABC OR TITLE_ABS:adeB OR TITLE_ABS:mtrCDE OR TITLE_ABS:cmeABC OR TITLE_ABS:\"RND transporter\" OR TITLE_ABS:\"multidrug transporter\") AND (TITLE_ABS:discordan* OR TITLE_ABS:\"unexplained resistance\" OR TITLE_ABS:\"very major error*\" OR TITLE_ABS:\"false susceptib*\" OR TITLE_ABS:\"no known resistance\") AND (TITLE_ABS:sequencing OR TITLE_ABS:genom*) AND PUB_YEAR:[2000 TO 2026]",
-   "max_records": 500
+   "query": "(TITLE_ABS:efflux OR TITLE_ABS:acrB OR TITLE_ABS:acrAB OR TITLE_ABS:mexAB OR TITLE_ABS:adeABC OR TITLE_ABS:adeB OR TITLE_ABS:mtrCDE OR TITLE_ABS:cmeABC OR TITLE_ABS:\"RND transporter\" OR TITLE_ABS:\"multidrug transporter\") AND (TITLE_ABS:discordan* OR TITLE_ABS:\"unexplained resistance\" OR TITLE_ABS:\"very major error*\" OR TITLE_ABS:\"false susceptib*\" OR TITLE_ABS:\"no known resistance\") AND (TITLE_ABS:sequencing OR TITLE_ABS:genom*) AND PUB_YEAR:[2000 TO 2026]"
   },
   {
    "id": "S6",
    "purpose": "Gap check: reviews on efflux + prediction (2019-2026)",
-   "query": "(TITLE_ABS:efflux OR TITLE_ABS:acrB OR TITLE_ABS:acrAB OR TITLE_ABS:mexAB OR TITLE_ABS:adeABC OR TITLE_ABS:adeB OR TITLE_ABS:mtrCDE OR TITLE_ABS:cmeABC OR TITLE_ABS:\"RND transporter\" OR TITLE_ABS:\"multidrug transporter\") AND (TITLE_ABS:\"antimicrobial resistance\" OR TITLE_ABS:\"antibiotic resistance\" OR TITLE_ABS:\"drug resistance\" OR TITLE_ABS:\"antimicrobial susceptibility\" OR TITLE_ABS:\"antibiotic susceptibility\" OR TITLE_ABS:MIC OR TITLE_ABS:\"minimum inhibitory concentration\") AND ((TITLE_ABS:\"machine learning\" OR TITLE_ABS:\"deep learning\" OR TITLE_ABS:\"random forest\" OR TITLE_ABS:\"gradient boosting\" OR TITLE_ABS:XGBoost OR TITLE_ABS:\"neural network\" OR TITLE_ABS:\"support vector machine\") OR (TITLE_ABS:GWAS OR TITLE_ABS:\"genome-wide association\" OR TITLE_ABS:pyseer OR TITLE_ABS:\"k-mer\") OR ((TITLE_ABS:\"whole genome sequencing\" OR TITLE_ABS:\"whole-genome sequencing\" OR TITLE_ABS:WGS OR TITLE_ABS:\"genotype-phenotype\" OR TITLE_ABS:\"genotype to phenotype\" OR TITLE_ABS:\"genotypic prediction\" OR TITLE_ABS:\"genomic prediction\") AND (TITLE_ABS:predict* OR TITLE_ABS:concordance OR TITLE_ABS:discordan*))) AND PUB_TYPE:review AND PUB_YEAR:[2019 TO 2026]",
-   "max_records": 500
+   "query": "(TITLE_ABS:efflux OR TITLE_ABS:acrB OR TITLE_ABS:acrAB OR TITLE_ABS:mexAB OR TITLE_ABS:adeABC OR TITLE_ABS:adeB OR TITLE_ABS:mtrCDE OR TITLE_ABS:cmeABC OR TITLE_ABS:\"RND transporter\" OR TITLE_ABS:\"multidrug transporter\") AND (TITLE_ABS:\"antimicrobial resistance\" OR TITLE_ABS:\"antibiotic resistance\" OR TITLE_ABS:\"drug resistance\" OR TITLE_ABS:\"antimicrobial susceptibility\" OR TITLE_ABS:\"antibiotic susceptibility\" OR TITLE_ABS:MIC OR TITLE_ABS:\"minimum inhibitory concentration\") AND ((TITLE_ABS:\"machine learning\" OR TITLE_ABS:\"deep learning\" OR TITLE_ABS:\"random forest\" OR TITLE_ABS:\"gradient boosting\" OR TITLE_ABS:XGBoost OR TITLE_ABS:\"neural network\" OR TITLE_ABS:\"support vector machine\") OR (TITLE_ABS:GWAS OR TITLE_ABS:\"genome-wide association\" OR TITLE_ABS:pyseer OR TITLE_ABS:\"k-mer\") OR ((TITLE_ABS:\"whole genome sequencing\" OR TITLE_ABS:\"whole-genome sequencing\" OR TITLE_ABS:WGS OR TITLE_ABS:\"genotype-phenotype\" OR TITLE_ABS:\"genotype to phenotype\" OR TITLE_ABS:\"genotypic prediction\" OR TITLE_ABS:\"genomic prediction\") AND (TITLE_ABS:predict* OR TITLE_ABS:concordance OR TITLE_ABS:discordan*))) AND PUB_TYPE:review AND PUB_YEAR:[2019 TO 2026]"
   },
   {
    "id": "S7",
    "purpose": "Gap check: reviews of ML/genomic AMR prediction (any mechanism, 2021-2026)",
-   "query": "(TITLE_ABS:\"machine learning\" OR TITLE_ABS:\"deep learning\" OR TITLE_ABS:\"random forest\" OR TITLE_ABS:\"gradient boosting\" OR TITLE_ABS:XGBoost OR TITLE_ABS:\"neural network\" OR TITLE_ABS:\"support vector machine\") AND (TITLE_ABS:\"antimicrobial resistance\" OR TITLE_ABS:\"antibiotic resistance\" OR TITLE_ABS:\"drug resistance\" OR TITLE_ABS:\"antimicrobial susceptibility\" OR TITLE_ABS:\"antibiotic susceptibility\" OR TITLE_ABS:MIC OR TITLE_ABS:\"minimum inhibitory concentration\") AND (TITLE_ABS:sequencing OR TITLE_ABS:genom*) AND (TITLE_ABS:predict* OR TITLE_ABS:concordance OR TITLE_ABS:discordan*) AND PUB_TYPE:review AND PUB_YEAR:[2021 TO 2026]",
-   "max_records": 1000
+   "query": "(TITLE_ABS:\"machine learning\" OR TITLE_ABS:\"deep learning\" OR TITLE_ABS:\"random forest\" OR TITLE_ABS:\"gradient boosting\" OR TITLE_ABS:XGBoost OR TITLE_ABS:\"neural network\" OR TITLE_ABS:\"support vector machine\") AND (TITLE_ABS:\"antimicrobial resistance\" OR TITLE_ABS:\"antibiotic resistance\" OR TITLE_ABS:\"drug resistance\" OR TITLE_ABS:\"antimicrobial susceptibility\" OR TITLE_ABS:\"antibiotic susceptibility\" OR TITLE_ABS:MIC OR TITLE_ABS:\"minimum inhibitory concentration\") AND (TITLE_ABS:sequencing OR TITLE_ABS:genom*) AND (TITLE_ABS:predict* OR TITLE_ABS:concordance OR TITLE_ABS:discordan*) AND PUB_TYPE:review AND PUB_YEAR:[2021 TO 2026]"
   },
   {
    "id": "S8",
    "purpose": "Named efflux loci in bacterial GWAS of resistance",
-   "query": "(TITLE_ABS:\"genome-wide association\" OR TITLE_ABS:pyseer OR TITLE_ABS:\"k-mer\") AND (TITLE_ABS:mtr* OR TITLE_ABS:acrB OR TITLE_ABS:adeB OR TITLE_ABS:mexB OR TITLE_ABS:cmeB OR TITLE_ABS:\"efflux\") AND (TITLE_ABS:resistance OR TITLE_ABS:susceptibility)",
-   "max_records": 300
+   "query": "(TITLE_ABS:\"genome-wide association\" OR TITLE_ABS:pyseer OR TITLE_ABS:\"k-mer\") AND (TITLE_ABS:mtr* OR TITLE_ABS:acrB OR TITLE_ABS:adeB OR TITLE_ABS:mexB OR TITLE_ABS:cmeB OR TITLE_ABS:\"efflux\") AND (TITLE_ABS:resistance OR TITLE_ABS:susceptibility)"
   },
   {
    "id": "S9",
    "purpose": "Reference papers for AMR databases and prediction tools",
-   "query": "(TITLE:\"Comprehensive Antibiotic Resistance Database\" OR TITLE:CARD OR TITLE:AMRFinderPlus OR TITLE:ResFinder OR TITLE:\"Resistance Gene Identifier\" OR TITLE:pyseer OR TITLE:PATRIC OR TITLE:BV-BRC) AND (TITLE_ABS:resistance OR TITLE_ABS:antimicrobial)",
-   "max_records": 300
+   "query": "(TITLE:\"Comprehensive Antibiotic Resistance Database\" OR TITLE:CARD OR TITLE:AMRFinderPlus OR TITLE:ResFinder OR TITLE:\"Resistance Gene Identifier\" OR TITLE:pyseer OR TITLE:PATRIC OR TITLE:BV-BRC) AND (TITLE_ABS:resistance OR TITLE_ABS:antimicrobial)"
   },
   {
    "id": "S10",
    "purpose": "Efflux variants with measured function (allele-level evidence)",
-   "query": "(TITLE_ABS:acrB OR TITLE_ABS:adeB OR TITLE_ABS:mexB OR TITLE_ABS:mtrD OR TITLE_ABS:mtrR OR TITLE_ABS:cmeB OR TITLE_ABS:ramR OR TITLE_ABS:marR) AND (TITLE_ABS:variant* OR TITLE_ABS:allele* OR TITLE_ABS:mutation* OR TITLE_ABS:polymorphism* OR TITLE_ABS:mosaic) AND (TITLE_ABS:resistance OR TITLE_ABS:susceptibility) AND PUB_YEAR:[2015 TO 2026]",
-   "max_records": 300
+   "query": "(TITLE_ABS:acrB OR TITLE_ABS:adeB OR TITLE_ABS:mexB OR TITLE_ABS:mtrD OR TITLE_ABS:mtrR OR TITLE_ABS:cmeB OR TITLE_ABS:ramR OR TITLE_ABS:marR) AND (TITLE_ABS:variant* OR TITLE_ABS:allele* OR TITLE_ABS:mutation* OR TITLE_ABS:polymorphism* OR TITLE_ABS:mosaic) AND (TITLE_ABS:resistance OR TITLE_ABS:susceptibility) AND PUB_YEAR:[2015 TO 2026]"
   },
   {
    "id": "S11",
    "purpose": "ML AMR prediction feature-importance studies naming efflux",
-   "query": "(TITLE_ABS:\"machine learning\" OR TITLE_ABS:\"random forest\" OR TITLE_ABS:\"gradient boosting\" OR TITLE_ABS:\"feature importance\" OR TITLE_ABS:interpretab*) AND TITLE_ABS:efflux AND (TITLE_ABS:resistance OR TITLE_ABS:MIC) AND PUB_YEAR:[2015 TO 2026]",
-   "max_records": 300
+   "query": "(TITLE_ABS:\"machine learning\" OR TITLE_ABS:\"random forest\" OR TITLE_ABS:\"gradient boosting\" OR TITLE_ABS:\"feature importance\" OR TITLE_ABS:interpretab*) AND TITLE_ABS:efflux AND (TITLE_ABS:resistance OR TITLE_ABS:MIC) AND PUB_YEAR:[2015 TO 2026]"
   },
   {
    "id": "S12",
    "purpose": "Efflux expression / regulatory variation vs genome-based prediction",
-   "query": "(TITLE_ABS:efflux) AND (TITLE_ABS:overexpress* OR TITLE_ABS:\"expression\" OR TITLE_ABS:promoter OR TITLE_ABS:regulator*) AND (TITLE_ABS:\"whole genome sequencing\" OR TITLE_ABS:\"genome-based\" OR TITLE_ABS:genotypic) AND (TITLE_ABS:resistance OR TITLE_ABS:susceptibility) AND PUB_YEAR:[2015 TO 2026]",
-   "max_records": 300
+   "query": "(TITLE_ABS:efflux) AND (TITLE_ABS:overexpress* OR TITLE_ABS:\"expression\" OR TITLE_ABS:promoter OR TITLE_ABS:regulator*) AND (TITLE_ABS:\"whole genome sequencing\" OR TITLE_ABS:\"genome-based\" OR TITLE_ABS:genotypic) AND (TITLE_ABS:resistance OR TITLE_ABS:susceptibility) AND PUB_YEAR:[2015 TO 2026]"
   }
  ]
 }
