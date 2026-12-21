@@ -1,0 +1,16 @@
+{
+  "label": "campylobacter-efflux-2017-2026",
+  "note": "Window starts 2017 because Shen et al. 2018 (10.1128/microbiolspec.arba-0013-2017) covers literature to about 2017; the overlap year is screened against it.",
+  "searches": [
+    {"id": "Q1", "purpose": "Core: Campylobacter plus any efflux term or named Campylobacter efflux gene",
+     "query": "TITLE_ABS:\"campylobacter\" AND (TITLE_ABS:\"efflux\" OR TITLE_ABS:\"cmeabc\" OR TITLE_ABS:\"cmeb\" OR TITLE_ABS:\"cmedef\" OR TITLE_ABS:\"cmer\" OR TITLE_ABS:\"cmeg\" OR TITLE_ABS:\"cmef\" OR TITLE_ABS:\"fexa\") AND PUB_YEAR:[2017 TO 2026]"},
+    {"id": "Q2", "purpose": "RE-CmeABC variant, all years (discovery paper predates the window)",
+     "query": "TITLE_ABS:\"campylobacter\" AND (TITLE_ABS:\"RE-cmeABC\" OR TITLE_ABS:\"resistance-enhancing\" OR TITLE_ABS:\"cmeB variant\" OR TITLE_ABS:\"variant cmeB\")"},
+    {"id": "Q3", "purpose": "Transporter families other than RND (MATE, MFS, ABC, SMR); supervisor-overlap check",
+     "query": "TITLE_ABS:\"campylobacter\" AND (TITLE_ABS:\"MATE\" OR TITLE_ABS:\"multidrug and toxic compound extrusion\" OR TITLE_ABS:\"major facilitator\" OR TITLE_ABS:\"small multidrug resistance\" OR TITLE_ABS:\"multidrug transporter\" OR TITLE_ABS:\"drug transporter\") AND PUB_YEAR:[2017 TO 2026]"},
+    {"id": "Q4", "purpose": "Pumps described without the word efflux",
+     "query": "TITLE_ABS:\"campylobacter\" AND (TITLE_ABS:\"multidrug resistance pump\" OR TITLE_ABS:\"transport system\" OR TITLE_ABS:\"tripartite\" OR TITLE_ABS:\"outer membrane factor\" OR TITLE_ABS:\"TolC\") AND (TITLE_ABS:\"antibiotic\" OR TITLE_ABS:\"antimicrobial\" OR TITLE_ABS:\"bile\") AND PUB_YEAR:[2017 TO 2026]"},
+    {"id": "Q5", "purpose": "Recent reviews of Campylobacter antimicrobial resistance (gap check)",
+     "query": "TITLE_ABS:\"campylobacter\" AND (TITLE_ABS:\"antimicrobial resistance\" OR TITLE_ABS:\"antibiotic resistance\" OR TITLE_ABS:\"efflux\") AND PUB_TYPE:\"review\" AND PUB_YEAR:[2019 TO 2026]"}
+  ]
+}
