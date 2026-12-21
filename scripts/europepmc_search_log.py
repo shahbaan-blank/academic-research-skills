@@ -24,6 +24,8 @@ Output, written next to each other in --out-dir:
     <name>_records.json  every kept record (id, doi, pmid, title, abstract,
                        year, journal, citedByCount, pubType, first_seen_in)
                        keyed by query id, plus the kept and unique totals
+    <name>_records.csv   one row per unique record, for import into Zotero or a
+                       screening sheet; the abstract is left out of the CSV
 
 A hit count is reported exactly as Europe PMC returned it on the run date.
 Counts change as the index grows, so the log records the UTC timestamp and
@@ -45,6 +47,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import csv
 from pathlib import Path
 from typing import Any
 
@@ -54,6 +57,9 @@ _TIMEOUT = 30
 _RETRIES = 3
 _BACKOFF = 2.0
 _MAX_PAGE = 100  # Europe PMC pages hold at most 1000; 100 keeps responses small
+_POLITE_EMAIL_ENV = "EUROPEPMC_POLITE_EMAIL"  # optional, as in europepmc_client.py:
+# rides the `email` parameter under Europe PMC's fair use, and is never logged or
+# written into an output file.
 _RETRY_STATUS = (429, 500, 502, 503, 504)  # 5xx included: Europe PMC returns a real
 # mid-run 503 under load, and one backoff recovers the query. Without the retry the
 # whole query is logged unreachable, which is honest but loses it.
@@ -64,6 +70,9 @@ class SearchUnavailable(Exception):
 
 
 def _get(params: dict[str, Any]) -> dict[str, Any]:
+    email = os.environ.get(_POLITE_EMAIL_ENV)
+    if email:
+        params = {**params, "email": email}
     url = _API + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": "ARS-europepmc-search-log"})
     for attempt in range(_RETRIES + 1):
@@ -236,6 +245,23 @@ def main(argv: list[str] | None = None) -> int:
         ),
         encoding="utf-8",
     )
+    # One row per unique record: keep it under the query that first returned it,
+    # so the CSV row count equals the unique total in the log.
+    unique_rows = [
+        rec
+        for qid, q in records.items()
+        for rec in q["records"]
+        if rec.get("first_seen_in") == qid
+    ]
+    fields = ["first_seen_in", "doi", "pmid", "source", "id", "year", "authors",
+              "title", "journal", "cited_by", "pub_types"]
+    with open(args.out_dir / f"{name}_records.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=fields, extrasaction="ignore")
+        w.writeheader()
+        for rec in unique_rows:
+            row = dict(rec)
+            row["pub_types"] = "; ".join(str(t) for t in (row.get("pub_types") or []))
+            w.writerow(row)
     return 0
 
 
