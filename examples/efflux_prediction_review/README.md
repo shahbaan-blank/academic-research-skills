@@ -14,7 +14,8 @@ both ask for at submission.
 | `card_counts.json` | CARD 4.0.2 efflux entries by detection-model type |
 | `amrfinder_counts.json` | AMRFinderPlus 2026-10-29.1 efflux entries, allele vs gene-family |
 
-Re-run:
+Re-run (the search-log runner itself lands in PR #3, which is the shared copy of
+that script; this PR no longer carries its own):
 
 ```bash
 python3 scripts/europepmc_search_log.py examples/efflux_prediction_review/search_plan.json --out OUT
